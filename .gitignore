@@ -56,6 +56,11 @@ checkpoints/
 checkpoints-meta/
 samples/
 
+# Inference outputs
+inference_output/
+samples_comparison.png
+target_image_*.png
+
 # OS
 .DS_Store
 Thumbs.db
