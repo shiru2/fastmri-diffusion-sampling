@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv
+
+# Distribution
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Data
+*.h5
+*.npy
+*.npz
+data/
+Score-base-inference/data/
+!Score-base-inference/data/.gitkeep
+
+# Training outputs
+workdir/
+eval/
+tensorboard/
+logs/
+*.log
+stdout.txt
+
+# Checkpoints
+*.pth
+*.pkl
+checkpoint*/
+checkpoints/
+checkpoints-meta/
+samples/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp files
+*.tmp
+*.bak
+.cache/

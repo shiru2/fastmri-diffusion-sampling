@@ -1,0 +1,22 @@
+=== NPY画像評価結果 ===
+実行日時: 2025-11-23 17:39:10
+
+【評価対象ファイル】
+元画像: ./Score-base-inference/samples/single-coil/001.npy
+再構成画像: ./Score-base-inference/inference_output/20251122_184206/001_checkpoint10_sym_symmetric_data_30.00_reconstructed.npy
+
+【画像情報】
+元画像サイズ: (320, 320)
+再構成画像サイズ: (320, 320)
+元画像の値域: [0.0000, 1.0000]
+再構成画像の値域: [0.0001, 1.0051]
+
+【評価結果】
+PSNR: 30.77 dB
+SSIM: 0.7738
+LPIPS: 0.0949
+
+【評価指標の説明】
+PSNR (Peak Signal-to-Noise Ratio): 値が大きいほど良い（一般的に30dB以上が良好）
+SSIM (Structural Similarity Index): 0〜1の値で、1に近いほど良い
+LPIPS (Learned Perceptual Image Patch Similarity): 値が小さいほど良い（0に近いほど知覚的に類似）
